@@ -1,8 +1,8 @@
 # AI Code Review Assignment (Python)
 
 ## Candidate
-- Name: Lawal Abdulrasheed
-- Approximate time spent: ~75 minutes
+- Name: Abdulrosheed Lawal
+- Approximate time spent: 35 minutes
 
 ---
 
